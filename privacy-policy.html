@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – TabFlow Smart Tab Manager</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d27;
+      --border: #2a2d3a;
+      --text: #e2e4ed;
+      --muted: #7b7f96;
+      --accent: #6366f1;
+      --accent-light: rgba(99,102,241,0.12);
+      --red: #f87171;
+      --green: #4ade80;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+    }
+
+    .logo-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.4rem;
+    }
+
+    .meta {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.9rem;
+    }
+
+    p { margin-bottom: 0.75rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      padding-left: 1.4rem;
+      margin-bottom: 0.75rem;
+    }
+
+    li { margin-bottom: 0.35rem; }
+
+    strong { color: var(--text); font-weight: 600; }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Callout boxes */
+    .callout {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      margin: 1rem 0;
+    }
+
+    .callout.green {
+      border-color: rgba(74,222,128,0.25);
+      background: rgba(74,222,128,0.06);
+    }
+
+    .callout.accent {
+      border-color: rgba(99,102,241,0.3);
+      background: var(--accent-light);
+    }
+
+    .callout-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.4rem;
+      color: var(--muted);
+    }
+
+    .callout.green .callout-title { color: var(--green); }
+    .callout.accent .callout-title { color: var(--accent); }
+
+    /* Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1rem 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+
+    th {
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+      text-align: left;
+      padding: 0.6rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 0.6rem 0.8rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    code {
+      font-family: "JetBrains Mono", "Fira Mono", "Courier New", monospace;
+      font-size: 0.82em;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0.1em 0.4em;
+      color: var(--text);
+    }
+
+    /* Sub-header for data groups */
+    h3 {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 1.2rem 0 0.5rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 1.3rem; }
+      body { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <div class="logo">
+        <span class="logo-dot"></span>
+        TabFlow
+      </div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Last updated: May 18, 2026 &nbsp;·&nbsp; Applies to: TabFlow – Smart Tab Manager (Chrome Extension)</p>
+    </header>
+
+    <!-- 1. Introduction -->
+    <section>
+      <h2>1. Introduction</h2>
+      <p>
+        TabFlow ("the extension", "we", "our") is a Chrome browser extension that helps you manage, organize, and search your open tabs. Privacy is a core design principle: <strong>all of your browsing data stays on your device</strong>. We do not operate a backend server, and we do not collect, sell, or share your personal data.
+      </p>
+      <div class="callout green">
+        <div class="callout-title">Our core commitment</div>
+        TabFlow processes everything locally. Your tabs, sessions, and habits never leave your browser — except for the limited external connections described in Section 4.
+      </div>
+      <p>
+        This policy describes what data TabFlow stores, why, and the narrow circumstances in which data reaches an external server.
+      </p>
+    </section>
+
+    <!-- 2. Data Stored Locally -->
+    <section>
+      <h2>2. Data Stored on Your Device</h2>
+      <p>All data listed below is stored exclusively in your browser's local storage (IndexedDB and <code>chrome.storage</code>). It is never transmitted to us or any third party, except where explicitly noted.</p>
+
+      <h3>Tab Activity</h3>
+      <p>To power health scores, analytics, and smart grouping, TabFlow stores per-tab records containing: URL, domain, title, first-seen timestamp, last-active timestamp, activation count, total active time, and dead-tab status. <strong>Retention: 30 days</strong>, then automatically deleted.</p>
+
+      <h3>Sessions</h3>
+      <p>When you save a session (manually or via auto-save), TabFlow stores a snapshot: session name, creation timestamp, and an array of tabs with their URL, title, favicon URL, and pinned status. Sessions are kept until you delete them.</p>
+
+      <h3>Analytics Events</h3>
+      <p>To calculate your "Tab Hoarder Score" and top-domain charts, TabFlow records local events such as <em>tab opened</em>, <em>session saved</em>, <em>group created</em>. Each event stores a timestamp, the domain (not the full URL), and the current tab count. <strong>No event data is ever sent to an external server. Retention: 90 days</strong>, then automatically deleted.</p>
+
+      <h3>Automation Rules</h3>
+      <p>Rules you create (name, trigger, conditions, action) are stored locally and used only to automate tab actions in your browser.</p>
+
+      <h3>Grouping Patterns</h3>
+      <p>TabFlow records co-occurrence pairs of domains (e.g., "github.com and stackoverflow.com are often open together") to suggest intelligent groups. Only domain names are stored — not URLs or page content.</p>
+
+      <h3>Settings</h3>
+      <p>Your preferences — theme, language, inactive-days threshold, compact mode, accent color, and auto-save toggle — are stored in <code>chrome.storage.local</code>.</p>
+
+      <h3>License Status</h3>
+      <p>If you activate a Pro license, TabFlow stores your license key and the email address associated with your Gumroad purchase in <code>chrome.storage.sync</code>. This allows your Pro status to persist across Chrome sign-in devices. See Section 5 for sync details.</p>
+
+      <div class="callout">
+        <div class="callout-title">Data Retention Summary</div>
+        <table>
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Storage</th>
+              <th>Retention</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Tab activity</td><td>IndexedDB</td><td>30 days (auto-deleted)</td></tr>
+            <tr><td>Analytics events</td><td>IndexedDB</td><td>90 days (auto-deleted)</td></tr>
+            <tr><td>Sessions</td><td>IndexedDB</td><td>Until you delete them</td></tr>
+            <tr><td>Rules</td><td>IndexedDB</td><td>Until you delete them</td></tr>
+            <tr><td>Domain patterns</td><td>IndexedDB</td><td>Until you uninstall</td></tr>
+            <tr><td>Settings</td><td><code>chrome.storage.local</code></td><td>Until you uninstall</td></tr>
+            <tr><td>License status</td><td><code>chrome.storage.sync</code></td><td>Until you deactivate</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 3. Data We Do NOT Collect -->
+    <section>
+      <h2>3. Data We Do Not Collect</h2>
+      <p>TabFlow does <strong>not</strong>:</p>
+      <ul>
+        <li>Send your browsing history, tab URLs, or tab titles to any server we control</li>
+        <li>Use any third-party analytics SDK (no Google Analytics, Mixpanel, Amplitude, or similar)</li>
+        <li>Use any error-tracking or crash-reporting service (no Sentry, Bugsnag, or similar)</li>
+        <li>Display advertising or share data with ad networks</li>
+        <li>Fingerprint your browser or device</li>
+        <li>Track you across websites</li>
+        <li>Store passwords, credit card numbers, or payment information</li>
+      </ul>
+    </section>
+
+    <!-- 4. External Connections -->
+    <section>
+      <h2>4. External Connections</h2>
+      <p>TabFlow makes exactly <strong>three types</strong> of external network requests, each described in full below.</p>
+
+      <h3>4.1 License Verification (Gumroad)</h3>
+      <p>When you activate a Pro license — and automatically every 30 days thereafter — TabFlow sends a verification request to Gumroad's API to confirm that your license key is valid.</p>
+      <ul>
+        <li><strong>Endpoint:</strong> <code>https://api.gumroad.com/v2/licenses/verify</code></li>
+        <li><strong>Data sent:</strong> your license key + TabFlow's product ID</li>
+        <li><strong>Data received:</strong> valid/invalid status + your Gumroad purchase email</li>
+        <li><strong>No tab data, browsing history, or usage data is ever included in this request.</strong></li>
+        <li>Gumroad's own privacy policy applies to data they receive: <a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer">gumroad.com/privacy</a></li>
+      </ul>
+
+      <h3>4.2 Dead Tab Detection (HEAD Requests)</h3>
+      <p>TabFlow's "dead tab" feature checks every 6 hours whether your open tabs are still reachable. It does this by sending a lightweight HTTP HEAD request directly to each tab's URL — no body, no cookies, no custom headers.</p>
+      <ul>
+        <li><strong>What is sent:</strong> the URL of each open tab (as the request target) — nothing more</li>
+        <li><strong>What is received:</strong> the HTTP status code</li>
+        <li><strong>Who receives the request:</strong> the website itself (not us)</li>
+        <li>Websites you visit may log this HEAD request in their server logs as a standard HTTP request from your IP address. TabFlow does not see or store the response beyond a status code.</li>
+        <li>You can disable this feature in Settings → Behavior.</li>
+      </ul>
+
+      <h3>4.3 Google Fonts</h3>
+      <p>TabFlow loads two typefaces — Inter and JetBrains Mono — from Google Fonts when the popup or side panel opens.</p>
+      <ul>
+        <li><strong>Endpoints:</strong> <code>fonts.googleapis.com</code>, <code>fonts.gstatic.com</code></li>
+        <li><strong>Data sent:</strong> standard HTTP request headers (no custom data from TabFlow)</li>
+        <li>Google may log the request as a standard font CDN access. Google's privacy policy applies: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a></li>
+      </ul>
+    </section>
+
+    <!-- 5. Chrome Sync -->
+    <section>
+      <h2>5. Chrome Sync</h2>
+      <p>
+        TabFlow stores your license status in <code>chrome.storage.sync</code>. This means if you are signed into Chrome on multiple devices, your Pro activation status and license key will sync across those devices automatically via Google's Chrome sync infrastructure.
+      </p>
+      <p>
+        Chrome sync data is encrypted in transit and at rest by Google. TabFlow does not control this sync channel, and we never receive a copy of your synced data. All other TabFlow data (sessions, rules, analytics, settings) is stored in <code>chrome.storage.local</code> or IndexedDB and does <strong>not</strong> sync across devices.
+      </p>
+    </section>
+
+    <!-- 6. Permissions -->
+    <section>
+      <h2>6. Permissions Used</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Why it's needed</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>tabs</code></td>
+              <td>Read the URL, title, favicon, and active/inactive status of open tabs — required for every core feature (search, grouping, health score, session save).</td>
+            </tr>
+            <tr>
+              <td><code>tabGroups</code></td>
+              <td>Create, update, and read Chrome tab groups for the grouping and archiving features.</td>
+            </tr>
+            <tr>
+              <td><code>storage</code></td>
+              <td>Persist your settings, license status, and (via IndexedDB) sessions, rules, and analytics locally.</td>
+            </tr>
+            <tr>
+              <td><code>alarms</code></td>
+              <td>Schedule background tasks: dead-tab scanning (every 6 hours), data cleanup (daily), and license re-verification (every 30 days).</td>
+            </tr>
+            <tr>
+              <td><code>sidePanel</code></td>
+              <td>Open the TabFlow dashboard as a Chrome side panel.</td>
+            </tr>
+            <tr>
+              <td><code>contextMenus</code></td>
+              <td>Add right-click context menu items ("Group domain", "Save session to TabFlow").</td>
+            </tr>
+            <tr>
+              <td><code>windows</code></td>
+              <td>Restore saved sessions into the correct browser windows.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 7. Your Rights -->
+    <section>
+      <h2>7. Your Data &amp; Your Control</h2>
+      <p>Because all data is stored locally on your device, you have full control:</p>
+      <ul>
+        <li><strong>Delete sessions</strong> individually from the Sessions view.</li>
+        <li><strong>Delete rules</strong> individually from the Rules view.</li>
+        <li><strong>Deactivate your Pro license</strong> from Settings → License — this removes the stored license key and email.</li>
+        <li><strong>Uninstall TabFlow</strong> to immediately and permanently delete all data the extension has stored (IndexedDB + chrome.storage).</li>
+      </ul>
+      <p>We do not hold any copy of your data on external servers, so there is nothing to request or erase from our end.</p>
+    </section>
+
+    <!-- 8. Children -->
+    <section>
+      <h2>8. Children's Privacy</h2>
+      <p>TabFlow is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has used this extension and provided personal data (e.g., a license key tied to a child's email), please contact us so we can take appropriate action.</p>
+    </section>
+
+    <!-- 9. Changes -->
+    <section>
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page. Continued use of TabFlow after changes are posted constitutes your acceptance of the revised policy. For significant changes, we will note them in the extension's release notes.</p>
+    </section>
+
+    <!-- 10. Contact -->
+    <section>
+      <h2>10. Contact</h2>
+      <p>If you have questions or concerns about this Privacy Policy or how TabFlow handles your data, please reach out:</p>
+      <div class="callout accent">
+        <div class="callout-title">Contact</div>
+        <strong>Email:</strong> <a href="mailto:lh.webapps@gmail.com">lh.webapps@gmail.com</a><br />
+        We aim to respond within 5 business days.
+      </div>
+    </section>
+
+    <footer>
+      <p>TabFlow – Smart Tab Manager &nbsp;·&nbsp; Privacy Policy &nbsp;·&nbsp; Effective May 18, 2026</p>
+      <p style="margin-top:0.4rem;">All data processed locally · No telemetry · No tracking</p>
+    </footer>
+
+  </div>
+</body>
+</html>
